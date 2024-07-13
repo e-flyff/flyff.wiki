@@ -1,0 +1,1 @@
+> Unlock the ultimate gaming experience with Eternal Flyff! Dive into a truly play-to-win server that’s completely free to play. Enjoy active GM & staff support and a game born from the community. Reach instant endgame status and join our thriving community today! Don’t miss out — join us now!
