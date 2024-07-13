@@ -1,2 +1,2 @@
-[Eternal Flyff](https://e-flyff.com)
-[Login](https://e-flyff.com/user/login)
+* [Eternal Flyff](https://e-flyff.com)
+* [Login](https://e-flyff.com/user/login)
